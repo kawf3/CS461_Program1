@@ -1,0 +1,15 @@
+# ninja log v6
+81	973	7882149451363746	CMakeFiles/program1.dir/src/bestfs.cpp.obj	710285711755029b
+52	979	7882149451080255	CMakeFiles/program1.dir/src/dfs.cpp.obj	18243231734fbecc
+66	984	7882149451223954	CMakeFiles/program1.dir/src/iddfs.cpp.obj	47900d40d6c91c
+36	1045	7882149450925495	CMakeFiles/program1.dir/src/bfs.cpp.obj	40f70c7a1a694a70
+96	1067	7882149451523757	CMakeFiles/program1.dir/src/astar.cpp.obj	40281ae64ef0b1f6
+6	1156	7882149450614900	CMakeFiles/program1.dir/src/main.cpp.obj	15057d47dafce7c2
+82	1071	7882150119748587	CMakeFiles/program1.dir/src/bfs.cpp.obj	40f70c7a1a694a70
+99	1084	7882150119923693	CMakeFiles/program1.dir/src/dfs.cpp.obj	18243231734fbecc
+120	1102	7882150120133424	CMakeFiles/program1.dir/src/iddfs.cpp.obj	47900d40d6c91c
+137	1173	7882150120269943	CMakeFiles/program1.dir/src/bestfs.cpp.obj	710285711755029b
+153	1198	7882150120455339	CMakeFiles/program1.dir/src/astar.cpp.obj	40281ae64ef0b1f6
+42	1252	7882150119345673	CMakeFiles/program1.dir/src/main.cpp.obj	15057d47dafce7c2
+61	1352	7882150119545564	CMakeFiles/program1.dir/src/graph.cpp.obj	24b1e4a161d5e5dc
+1353	1739	7882150132439427	program1.exe	e297c32444342f43

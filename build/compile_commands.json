@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/CS461_Program_One/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx86\\x86\\cl.exe  /nologo /TP -IC:\\CS461_Program_One\\src /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O2 /Ob2 /DNDEBUG -std:c++17 /FoCMakeFiles\\program1.dir\\src\\main.cpp.obj /FdCMakeFiles\\program1.dir\\ /FS -c C:\\CS461_Program_One\\src\\main.cpp",
+  "file": "C:/CS461_Program_One/src/main.cpp",
+  "output": "C:/CS461_Program_One/build/CMakeFiles/program1.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/CS461_Program_One/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx86\\x86\\cl.exe  /nologo /TP -IC:\\CS461_Program_One\\src /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O2 /Ob2 /DNDEBUG -std:c++17 /FoCMakeFiles\\program1.dir\\src\\graph.cpp.obj /FdCMakeFiles\\program1.dir\\ /FS -c C:\\CS461_Program_One\\src\\graph.cpp",
+  "file": "C:/CS461_Program_One/src/graph.cpp",
+  "output": "C:/CS461_Program_One/build/CMakeFiles/program1.dir/src/graph.cpp.obj"
+},
+{
+  "directory": "C:/CS461_Program_One/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx86\\x86\\cl.exe  /nologo /TP -IC:\\CS461_Program_One\\src /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O2 /Ob2 /DNDEBUG -std:c++17 /FoCMakeFiles\\program1.dir\\src\\bfs.cpp.obj /FdCMakeFiles\\program1.dir\\ /FS -c C:\\CS461_Program_One\\src\\bfs.cpp",
+  "file": "C:/CS461_Program_One/src/bfs.cpp",
+  "output": "C:/CS461_Program_One/build/CMakeFiles/program1.dir/src/bfs.cpp.obj"
+},
+{
+  "directory": "C:/CS461_Program_One/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx86\\x86\\cl.exe  /nologo /TP -IC:\\CS461_Program_One\\src /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O2 /Ob2 /DNDEBUG -std:c++17 /FoCMakeFiles\\program1.dir\\src\\dfs.cpp.obj /FdCMakeFiles\\program1.dir\\ /FS -c C:\\CS461_Program_One\\src\\dfs.cpp",
+  "file": "C:/CS461_Program_One/src/dfs.cpp",
+  "output": "C:/CS461_Program_One/build/CMakeFiles/program1.dir/src/dfs.cpp.obj"
+},
+{
+  "directory": "C:/CS461_Program_One/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx86\\x86\\cl.exe  /nologo /TP -IC:\\CS461_Program_One\\src /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O2 /Ob2 /DNDEBUG -std:c++17 /FoCMakeFiles\\program1.dir\\src\\iddfs.cpp.obj /FdCMakeFiles\\program1.dir\\ /FS -c C:\\CS461_Program_One\\src\\iddfs.cpp",
+  "file": "C:/CS461_Program_One/src/iddfs.cpp",
+  "output": "C:/CS461_Program_One/build/CMakeFiles/program1.dir/src/iddfs.cpp.obj"
+},
+{
+  "directory": "C:/CS461_Program_One/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx86\\x86\\cl.exe  /nologo /TP -IC:\\CS461_Program_One\\src /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O2 /Ob2 /DNDEBUG -std:c++17 /FoCMakeFiles\\program1.dir\\src\\bestfs.cpp.obj /FdCMakeFiles\\program1.dir\\ /FS -c C:\\CS461_Program_One\\src\\bestfs.cpp",
+  "file": "C:/CS461_Program_One/src/bestfs.cpp",
+  "output": "C:/CS461_Program_One/build/CMakeFiles/program1.dir/src/bestfs.cpp.obj"
+},
+{
+  "directory": "C:/CS461_Program_One/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx86\\x86\\cl.exe  /nologo /TP -IC:\\CS461_Program_One\\src /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O2 /Ob2 /DNDEBUG -std:c++17 /FoCMakeFiles\\program1.dir\\src\\astar.cpp.obj /FdCMakeFiles\\program1.dir\\ /FS -c C:\\CS461_Program_One\\src\\astar.cpp",
+  "file": "C:/CS461_Program_One/src/astar.cpp",
+  "output": "C:/CS461_Program_One/build/CMakeFiles/program1.dir/src/astar.cpp.obj"
+}
+]
